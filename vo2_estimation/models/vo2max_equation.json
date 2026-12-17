@@ -1,0 +1,41 @@
+{
+  "intercept": 109.20005748823456,
+  "bmi_coef": -2.084707979747777,
+  "slope_coef": -128.01157662256338,
+  "median_bmi_if_unknown": 21.79012345679012,
+  "leave_one_out_metrics": {
+    "n": 13,
+    "MAE": 2.502667748558415,
+    "RMSE": 3.9036652692013676,
+    "bias": -0.6062004462870875,
+    "within_5_pct": 76.92307692307693,
+    "baseline_MAE_group_mean": 3.74319526627219
+  },
+  "fit_settings": {
+    "rms_lower": 50,
+    "rms_upper": null,
+    "sprint_rms_threshold": 700,
+    "min_fit_windows_pooled": 30,
+    "min_fit_windows_per_segment": 18
+  },
+  "segment_settings": {
+    "hr_min_bpm": 35,
+    "hr_max_bpm": 230,
+    "hr_max_jump_fraction": 0.2,
+    "hr_jump_max_gap_s": 10,
+    "rms_max": 10000,
+    "max_interpolated_gap_s": 9,
+    "window_length_s": 60,
+    "window_step_s": 10,
+    "min_valid_fraction": 0.7,
+    "hr_lag_s": 20,
+    "min_segment_duration_s": 300,
+    "min_hr_std_bpm": 1.0,
+    "min_rms_std": 1.0,
+    "data_period_days": 120,
+    "min_hours_in_period": 15,
+    "reject_outlier_segments": true,
+    "outlier_mad_factor": 3.5,
+    "min_segments_for_outlier_check": 5
+  }
+}
